@@ -1,0 +1,7 @@
+# data, model checkpoints and logs (recreated by code/run_all.sh)
+data/
+models/
+logs/
+
+__pycache__/
+*.pyc

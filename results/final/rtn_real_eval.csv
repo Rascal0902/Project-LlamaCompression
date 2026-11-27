@@ -1,0 +1,4 @@
+name,exp,method,bits,group,calib_src,n_calib,act_order,ppl,size_mb,gpu_mem_mb,tok_s,time_s,notes
+rtn_w8g128,E1,rtn,8,128,,,0,3.1170,1450.9,3186.3,105.0,0.2,"real checkpoint (compressed-tensors pack-quantized; our RTN codes, FP16 scales, zero points); reloaded from saved folder"
+rtn_w4g128,E1,rtn,4,128,,,0,3.5362,983.3,3186.3,106.8,0.2,"real checkpoint (compressed-tensors pack-quantized; our RTN codes, FP16 scales, zero points); reloaded from saved folder"
+rtn_w3g128,E1,rtn,3,128,,,0,6.8319,866.4,3185.9,105.0,0.2,"real checkpoint (compressed-tensors pack-quantized; our RTN codes, FP16 scales, zero points); reloaded from saved folder"

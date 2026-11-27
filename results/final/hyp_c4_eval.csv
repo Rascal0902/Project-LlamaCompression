@@ -1,0 +1,10 @@
+name,eval_set,ppl
+ft_fp16,eval_c4_heldout(500),16.272414860204737
+gptq_w4g128_ts-256,eval_c4_heldout(500),18.6789263541905
+awq_w4g128_ts-256_clip,eval_c4_heldout(500),18.412397995986822
+gptq_w3g128_ts-256,eval_c4_heldout(500),32.40446481710464
+awq_w3g128_ts-256_clip,eval_c4_heldout(500),30.422099957470664
+gptq_w3g128_c4-256,eval_c4_heldout(500),24.69897615468005
+awq_w3g128_c4-256_clip,eval_c4_heldout(500),29.018233381569566
+gptq_w3g128_ts-256_fp16o,eval_c4_heldout(500),30.629944898014738
+awq_w3g128_ts-256_clip_fp16o,eval_c4_heldout(500),27.22971154346502

@@ -1,0 +1,10 @@
+name,exp,method,bits,group,calib_src,n_calib,act_order,ppl,size_mb,gpu_mem_mb,tok_s,time_s,notes
+awq_w8g128_ts-256_clip,E1,awq,8,128,ts,256,0,3.1165,1467.4,3185.4,,117.1,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); reloaded from saved folder
+awq_w4g32_ts-256_clip,E2,awq,4,32,ts,256,0,3.2273,1054.1,3251.5,,126.7,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); reloaded from saved folder
+awq_w4g64_ts-256_clip,E2,awq,4,64,ts,256,0,3.2662,1017.9,3207.1,,120.0,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); reloaded from saved folder
+awq_w4g128_ts-16_clip,E3,awq,4,128,ts,16,0,3.2988,999.7,3185.4,,17.4,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); reloaded from saved folder
+awq_w4g128_c4-16_clip,E3,awq,4,128,c4,16,0,3.3319,999.7,3185.4,,25.3,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); reloaded from saved folder
+awq_w4g128_ts-512_clip,E3,awq,4,128,ts,512,0,3.2953,999.7,3185.4,,295.3,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); model+cache on CPU (memory only); reloaded from saved folder
+instruct_awq_w4g128_chat256_clip,E5,awq,4,128,ts_chat,256,0,6.3584,999.7,3186.3,,173.8,speed not measured (shared GPU); AWQ + auto_clip; model+cache on CPU; reloaded from saved folder
+instruct_awq_w4g128_plain256_clip,E5,awq,4,128,ts_plain,256,0,6.4091,999.7,3185.4,,117.5,speed not measured (shared GPU); AWQ + auto_clip; reloaded from saved folder
+awq_w4g128_c4-512_clip,E3,awq,4,128,c4,512,0,3.3229,999.7,3186.4,,433.0,speed not measured (shared GPU); AWQ + auto_clip (AutoAWQ port); model+cache on CPU (memory only); reloaded from saved folder
